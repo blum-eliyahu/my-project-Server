@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "CN6uITEMIfs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\eli_ort\\OneDrive\\מסמכים\\mego-ELIYAHU\\github\\task sagive\\server\\MyServer\\MyServer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\eli_ort\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\eli_ort\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
